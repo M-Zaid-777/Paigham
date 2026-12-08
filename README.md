@@ -17,7 +17,7 @@ A PHP university project for user accounts and messaging. It uses `mysqli` to co
 
 ## Run it locally
 
-Use a local server with PHP and the `mysqli` extension enabled. Configure the database connection in `includefiles/connection.php` and `get_users_data.php`. The supplied files do not include a SQL schema or database backup, so the original database structure must be recovered before account and messaging features can be tested.
+Use a local server with PHP and the `mysqli` extension enabled. Create the MySQL database expected by the connection settings, then configure `includefiles/connection.php` and `get_users_data.php`. The connection script creates the `users` and `users_chat` tables when they are missing, so a separate SQL schema is not required. No database backup or sample user data is included.
 
 ## Hosting
 
